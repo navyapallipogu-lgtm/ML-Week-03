@@ -1,0 +1,46 @@
+WEEK 03 - REGRESSION RESULTS
+=============================================
+
+Dataset Information
+Total records: 15
+Feature: Study Hours
+Target: Score
+Training records: 12
+Testing records: 3
+
+Dummy Regressor
+-----------------------------------
+MAE: 21.417
+R2 Score: -0.002
+
+Linear Regression
+-----------------------------------
+MAE: 0.993
+R2 Score: 0.998
+
+Polynomial Regression
+-----------------------------------
+MAE: 0.988
+R2 Score: 0.998
+
+Best model based on test MAE:
+Polynomial Regression
+
+Actual vs Predicted Values
+Actual: 79.00, Predicted: 77.51
+Actual: 89.00, Predicted: 87.96
+Actual: 35.00, Predicted: 35.43
+
+BOUNDARY TESTING
+=============================================
+Empty input: Rejected: Empty input
+Single item: Accepted: Valid numeric input
+Zero value: Accepted: Valid numeric input
+Negative value: Accepted: Valid numeric input
+Duplicate values: Accepted: Valid numeric input
+Duplicate dataset records: 0
+
+Files created successfully:
+regression_data.csv
+outputs/regression_output.txt
+outputs/regression_comparison.png

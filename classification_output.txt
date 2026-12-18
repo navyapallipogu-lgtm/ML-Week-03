@@ -1,0 +1,21 @@
+PS C:\Users\navya\OneDrive\Pictures\Desktop\week-03> python classification.py
+Logistic Regression Validation Accuracy: 0.9630
+KNN Validation Accuracy: 0.9259
+SVM Validation Accuracy: 1.0000
+
+Selected Model: SVM
+
+Test Accuracy: 0.9629629629629629
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00         9
+     class_1       0.92      1.00      0.96        11
+     class_2       1.00      0.86      0.92         7
+
+    accuracy                           0.96        27
+   macro avg       0.97      0.95      0.96        27
+weighted avg       0.97      0.96      0.96        27
+
+PS C:\Users\navya\OneDrive\Pictures\Desktop\week-03> 
